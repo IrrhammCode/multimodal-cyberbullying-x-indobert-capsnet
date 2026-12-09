@@ -1,0 +1,46 @@
+# Byte-compiled and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Datasets and large binary artifacts (hosted externally)
+/data/
+/checkpoints/
+/models/
+/logs/
+*.pt
+*.pth
+*.pkl
+*.npz
+*.bin
+*.model
+*.kv
+*.npy
+
+# Generated experiment outputs (summary CSVs in results/ are tracked explicitly)
+/results/text_stream/
+/results/image_stream/
+/results/late_fusion/
+/results/optimization/
+/results/qualitative/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,8 @@
+rank,optimizer,best_lr,test_acc,test_prec,test_macro_f1
+1,NAdam,2.5e-4,0.822,0.837,0.813
+2,Adamax,2.0e-3,0.821,0.836,0.811
+3,RMSprop,1.0e-4,0.820,0.827,0.813
+4,Adagrad,5.0e-3,0.820,0.832,0.811
+5,Adam (Base),2.0e-4,0.818,0.831,0.808
+6,SGD,5.0e-2,0.815,0.831,0.804
+7,Adadelta,1.0,0.813,0.821,0.805

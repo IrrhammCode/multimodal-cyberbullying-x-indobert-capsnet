@@ -1,0 +1,7 @@
+weight_text,weight_image,setting,test_acc,test_prec,test_rec,test_macro_f1
+0.00,1.00,Image Only,0.620,0.608,0.626,0.617
+0.20,0.80,Late Fusion,0.688,0.675,0.696,0.686
+0.40,0.60,Late Fusion,0.778,0.768,0.783,0.776
+0.60,0.40,Late Fusion,0.821,0.817,0.816,0.816
+0.80,0.20,Optimal Late Fusion (w*),0.822,0.819,0.815,0.822
+1.00,0.00,Text Only,0.821,0.823,0.807,0.815

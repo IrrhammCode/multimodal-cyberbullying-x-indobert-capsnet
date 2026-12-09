@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-cyberbullying-detection"
+version = "1.0.0"
+description = "Multimodal cyberbullying detection on Platform X using IndoBERT, TF-IDF, FastText, ResNet-50, Capsule Network, and Decision Late Fusion."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Irham Muhammad Hamzah", email = "irrhammhmz@student.telkomuniversity.ac.id" },
+]
+keywords = [
+    "cyberbullying-detection",
+    "multimodal-learning",
+    "indobert",
+    "fasttext",
+    "capsule-network",
+    "resnet50",
+    "late-fusion",
+]
+dependencies = [
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "transformers>=4.35.0",
+    "tokenizers>=0.14.0",
+    "scikit-learn>=1.3.0",
+    "pandas>=2.1.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+    "gensim>=4.3.0",
+    "scipy>=1.11.0",
+    "statsmodels>=0.14.0",
+    "tqdm>=4.65.0",
+    "psutil>=5.9.0",
+    "optuna>=3.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

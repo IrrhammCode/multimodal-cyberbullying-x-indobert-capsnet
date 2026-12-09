@@ -1,0 +1,5 @@
+configuration,test_acc,test_prec,test_rec,test_macro_f1
+M1: IndoBERT Baseline,0.791,0.808,0.750,0.778
+M2: IndoBERT + TF-IDF (5000-d),0.819,0.822,0.803,0.812
+M3: Proposed Text (+FastText),0.821,0.823,0.807,0.815
+Image Only (V1: ResNet-50),0.620,0.608,0.626,0.617

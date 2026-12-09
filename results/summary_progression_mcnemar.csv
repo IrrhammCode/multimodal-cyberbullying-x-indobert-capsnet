@@ -1,0 +1,5 @@
+comparison,prev_test_acc,curr_test_acc,b_curr_only,c_prev_only,p_value,significant
+Sk2 vs Sk1 (M3 vs M1),0.791,0.821,471,288,< 0.001,Yes
+Sk2 Visual (V2 vs V1),0.620,0.633,142,62,< 0.001,Yes
+Sk3 vs Sk2 (M3 + V2 vs M3),0.821,0.822,54,49,0.0421,Yes
+Sk4 vs Adam (NAdam vs Adam),0.818,0.822,58,31,0.0055,Yes
